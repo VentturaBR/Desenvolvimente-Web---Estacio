@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ventura Informática - Contato</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ventura Informática</h1>
+        <p>Computadores, peças e assistência técnica em um só lugar.</p>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="menu">&#9776; Menu</button>
+        <nav id="menu">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="produto.html">Produtos</a></li>
+                <li><a href="produto.html#servicos">Serviços</a></li>
+                <li><a href="contatos.html" class="ativo">Contato</a></li>
+                <li><a href="carrinho.html">Carrinho <span class="contador" id="contador">0</span></a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Formulário de solicitação de serviço (validado em js/formulario.js) -->
+        <section id="solicitar-servico">
+            <h2>Solicitar Serviço</h2>
+            <p>Escolha o serviço desejado e informe seus dados:</p>
+
+            <form id="form-servico" action="#" method="post" novalidate>
+                <fieldset>
+                    <legend>Serviços desejados</legend>
+                    <input type="checkbox" id="s1" name="servico" value="limpeza"> <label for="s1">Limpeza preventiva</label><br>
+                    <input type="checkbox" id="s2" name="servico" value="manutencao"> <label for="s2">Manutenção</label><br>
+                    <input type="checkbox" id="s3" name="servico" value="perifericos"> <label for="s3">Instalação de periféricos</label><br>
+                    <input type="checkbox" id="s4" name="servico" value="formatacao"> <label for="s4">Formatação / programas</label><br>
+                    <input type="checkbox" id="s5" name="servico" value="upgrade"> <label for="s5">Upgrade de componentes</label>
+                    <span class="erro" id="erro-servico"></span>
+                </fieldset>
+
+                <div class="campo">
+                    <label for="atendimento">Tipo de atendimento:</label><br>
+                    <select id="atendimento" name="atendimento">
+                        <option value="loja">Levar até a loja</option>
+                        <option value="domicilio">Atendimento em domicílio</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="nome">Nome:</label><br>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome">
+                    <span class="erro" id="erro-nome"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail:</label><br>
+                    <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com">
+                    <span class="erro" id="erro-email"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone:</label><br>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+                    <span class="erro" id="erro-telefone"></span>
+                </div>
+
+                <div class="campo">
+                    <label for="mensagem">Descreva o problema ou pedido:</label><br>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva aqui..."></textarea>
+                    <small id="contagem-mensagem">0 caracteres</small>
+                    <span class="erro" id="erro-mensagem"></span>
+                </div>
+
+                <input type="submit" value="Enviar Solicitação">
+                <p id="retorno-form" role="status"></p>
+            </form>
+        </section>
+
+        <section id="contato">
+            <h2>Onde nos encontrar</h2>
+            <p><strong>Endereço:</strong> Rua Das Maravilhas, 123 - Centro</p>
+            <p><strong>Telefone:</strong> (48) 9999-9999</p>
+            <p><strong>E-mail:</strong> contato@venturainformatica.com.br</p>
+            <p><strong>Horário:</strong> Segunda a sexta, 9h às 18h; sábado, 9h às 13h.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ventura Informática. Todos os direitos reservados.</p>
+        <p><small>Fotos: <a href="https://www.pexels.com" target="_blank" rel="noopener">Pexels</a></small></p>
+        <p>Rua Das Maravilhas, 123 - Centro | (48) 9999-9999 | contato@venturainformatica.com.br</p>
+    </footer>
+
+    <script src="js/dados.js"></script>
+    <script src="js/loja.js"></script>
+    <script src="js/formulario.js"></script>
+</body>
+</html>
